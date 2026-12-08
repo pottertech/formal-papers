@@ -18,6 +18,10 @@ on:
   push:
     branches:
       - merge
+      - main
+  pull_request:
+    branches:
+      - main
   pull_request:
     branches:
       - main

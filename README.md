@@ -1,5 +1,20 @@
 # Formal Papers & PaperLib
 
+> **About this repository (pottertech):** this repository is a *mirror* of
+> [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers)
+> at upstream release `v4.36.0` (imported 2026-12-08). It exists under the
+> pottertech organization to (a) keep a buildable local copy of the shared
+> **PaperLib** library and (b) eventually contribute formalized works via
+> `formal-papers-<period>` repositories maintained by pottertech. All credit
+> for the library, tooling, and documentation design belongs to the upstream
+> Google DeepMind project; this mirror does not redistribute the works
+> themselves, only what upstream's Apache-2.0 license permits. Please report
+> upstream bugs in [upstream's issue tracker](https://github.com/pottertech/formal-papers/issues)
+> and pottertech-specific problems (mirroring, CI here, shard scaffolding) in
+> [this repository's issues](https://github.com/pottertech/formal-papers/issues).
+
+**Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lean 4**, built on **PaperLib**, a shared library of reusable definitions, structures, and theorems.
+
 **Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lean 4**, built on **PaperLib**, a shared library of reusable definitions, structures, and theorems.
 
 Formalizing a research paper often requires developing background theory not yet available in Mathlib or other shared libraries. We are sharing these AI-generated formalizations and **PaperLib** to reduce that burden. PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it.
@@ -15,7 +30,7 @@ The Lean formalizations, documentation, and per-paper notes in this project were
 - **Formalization notes are not claims of errors in the source papers.** Per-paper `README.md` notes record difficulties encountered when translating informal statements into Lean 4; these typically stem from omitted standing conventions, implicit domain assumptions, or informal-to-formal translation mistakes by our AI pipeline.
 - If a work exists in multiple versions, we may not have formalized the most up-to-date version.
 
-Please treat all contents of these repositories as experimental research artifacts, and verify definitions, statements, and axiom dependencies carefully before relying on them. If you spot a mistake in our formalizations or have any suggestions, please [file an issue](https://github.com/google-deepmind/formal-papers/issues).
+Please treat all contents of these repositories as experimental research artifacts, and verify definitions, statements, and axiom dependencies carefully before relying on them. If you spot a mistake in our formalizations or have any suggestions, please [file an issue](https://github.com/pottertech/formal-papers/issues).
 
 ## Quickstart
 
@@ -146,8 +161,8 @@ Each work directory contains its own `lakefile.toml`, [`formalization.yaml`](htt
 
 If you find a bug, formalization discrepancy, misformulated `megatheorem`, citation or attribution error, or outdated paper version, or if you have author feedback or suggestions, please open a GitHub issue:
 
-- **Paper-specific discrepancies and author notes:** file an issue in that work's `formal-papers-<period>` repository using its **Report Discrepancy / Author Note** issue template, or open a [discrepancy report in `formal-papers`](https://github.com/google-deepmind/formal-papers/issues/new?template=discrepancy-report.yml) if you are unsure where it belongs.
-- **`PaperLib`, tooling, build/cache bugs, or general feedback:** open an issue in [`formal-papers`](https://github.com/google-deepmind/formal-papers/issues).
+- **Paper-specific discrepancies and author notes:** file an issue in that work's `formal-papers-<period>` repository using its **Report Discrepancy / Author Note** issue template, or open a [discrepancy report in `formal-papers`](https://github.com/pottertech/formal-papers/issues/new?template=discrepancy-report.yml) if you are unsure where it belongs.
+- **`PaperLib`, tooling, build/cache bugs, or general feedback:** open an issue in [`formal-papers`](https://github.com/pottertech/formal-papers/issues).
 
 Including the source work (`arXiv` ID or DOI), repository path, and affected Lean module or declaration name helps us triage quickly. Pull requests fixing issues are also welcome; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
